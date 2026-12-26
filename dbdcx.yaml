@@ -3,7 +3,7 @@ title: "Autobahn: Roadworks and Traffic in Germany"
 description: >
   The roadworks, closures, traffic warnings, charging stations and lorry parks on the German motorways, from Die
   Autobahn GmbH des Bundes.
-version: 0.0.2
+version: 0.0.3
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
