@@ -5,7 +5,7 @@ use std::marker::PhantomData;
 
 use dbdcx::Error;
 use dbdcx::arrow_buffer::Buffer;
-use dbdcx::functions::{Description, Function, HostContext, Metadata, RunContext, TableWork, Unit, Worker};
+use dbdcx::functions::{Description, Function, HostContext, Metadata, RunContext, Unit, Work, Worker};
 use dbdcx::runtime::logging::Level;
 use futures::{StreamExt, stream};
 use serde_json::{Value, json};
@@ -40,7 +40,7 @@ impl<S: Service> Function for Read<S> {
     }
 
     async fn run(call: &Metadata, cx: &mut RunContext) -> Result<(), Error> {
-        let work = TableWork::new(read::<S>).constant_state(call.bytes());
+        let work = Work::new(read::<S>).constant_state(call.bytes());
         cx.yield_work(work.produces_output()).await?;
         Ok(())
     }
@@ -138,7 +138,7 @@ impl Function for ReadRoads {
     }
 
     async fn run(call: &Metadata, cx: &mut RunContext) -> Result<(), Error> {
-        let work = TableWork::new(read_roads).constant_state(call.bytes());
+        let work = Work::new(read_roads).constant_state(call.bytes());
         cx.yield_work(work.produces_output()).await?;
         Ok(())
     }
