@@ -1,0 +1,30 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_roadworks('A1') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_warnings('A1') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_closures('A1') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_charging_stations('A1') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_lorry_parks('A1') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM autobahn_roads() LIMIT 0)
+----
+0

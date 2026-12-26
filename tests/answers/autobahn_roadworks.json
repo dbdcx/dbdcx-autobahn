@@ -1,0 +1,132 @@
+{
+ "roadworks": [
+  {
+   "identifier": "2025-022818--vi-bs.2026-12-10_00-00-00-000.devi-zus.2026-06-01_00-00-00-000.de9",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "48.806578665452065,12.975475342235223,48.8102176173995,12.967685151513752",
+   "point": "48.806578665452065,12.975475342235223",
+   "startLcPosition": "25",
+   "impact": {
+    "lower": "Deggendorf",
+    "upper": "Isarblick",
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Passau -> Nürnberg",
+   "title": "A3 | Isarblick - Deggendorf",
+   "startTimestamp": "2026-12-10T00:00:00+01:00",
+   "coordinate": {
+    "lat": 48.806578665452065,
+    "long": 12.975475342235223
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 10.12.26 um 00:00 Uhr",
+    "Ende: 29.03.27 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 09.07.27)",
+    "",
+    "A3: Passau -> Nürnberg, zwischen 0.3 km hinter Isarblick und 2.2 km vor AK Deggendorf",
+    "",
+    "Länge: 0.7 km | Maximale Durchfahrtsbreite: 6.8 m",
+    "",
+    "A3 Brückeninstandsetzung Donaubrücke Deggenau"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      12.975475342,
+      48.806578665
+     ],
+     [
+      12.975122,
+      48.806761301
+     ],
+     [
+      12.9740819,
+      48.807267201
+     ],
+     [
+      12.975475342,
+      48.806578665
+     ]
+    ]
+   }
+  },
+  {
+   "identifier": "2023-000426--vi-bs.2026-12-13_00-00-00-000.devi-bs.2023-08-01_00-00-00-000.de3",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "49.45771265942274,11.242888409563156,49.4458598724989,11.23178597477355",
+   "point": "49.45771265942274,11.242888409563156",
+   "startLcPosition": "48",
+   "impact": {
+    "lower": "Brunn",
+    "upper": "Nürnberg",
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "BREAKDOWN_LANE"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Halle/Leipzig -> Nürnberg",
+   "title": "A3 | Nürnberg - Brunn",
+   "startTimestamp": "2026-12-13T00:00:00+01:00",
+   "coordinate": {
+    "lat": 49.45771265942274,
+    "long": 11.242888409563156
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 13.12.26 um 00:00 Uhr",
+    "Ende: 01.07.27 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 13.12.27)",
+    "",
+    "A9: Halle/Leipzig -> Nürnberg, zwischen 0.1 km hinter AK Nürnberg und 3.2 km vor Brunn",
+    "",
+    "Länge: 1.56 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 7.5 m",
+    "",
+    "A9 Brückenneubau"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      11.24288841,
+      49.457712659
+     ],
+     [
+      11.2426043,
+      49.457408001
+     ],
+     [
+      11.2419664,
+      49.456772401
+     ],
+     [
+      11.24288841,
+      49.457712659
+     ]
+    ]
+   }
+  }
+ ]
+}

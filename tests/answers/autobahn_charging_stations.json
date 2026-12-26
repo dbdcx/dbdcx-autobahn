@@ -1,0 +1,72 @@
+{
+ "electric_charging_station": [
+  {
+   "identifier": "30256",
+   "icon": "charging_plug_strong",
+   "isBlocked": "false",
+   "future": false,
+   "display_type": "STRONG_ELECTRIC_CHARGING_STATION",
+   "subtitle": "Schnellladeeinrichtung",
+   "title": "A3 | Arnheim | Logebachtal (Ost)",
+   "startTimestamp": "30.03.2026",
+   "coordinate": {
+    "lat": 50.675099,
+    "long": 7.296315
+   },
+   "description": [
+    "A3 | Arnheim | Logebachtal (Ost)",
+    "",
+    "4 Ladepunkte ",
+    "DC Kupplung Combo (CCS)",
+    "200+kW",
+    "",
+    "Ladesäulenbetreiber: Autostrom plus GmbH",
+    "",
+    "Ausstattungsmerkmale:",
+    "- Überdachung",
+    "- Beleuchtung",
+    "- Ad-Hoc-Laden",
+    "- Barrierefrei",
+    "",
+    "Dieser Standort ist Teil des Deutschlandnetzes."
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "30255",
+   "icon": "charging_plug_strong",
+   "isBlocked": "false",
+   "future": false,
+   "display_type": "STRONG_ELECTRIC_CHARGING_STATION",
+   "subtitle": "Schnellladeeinrichtung",
+   "title": "A3 | Arnheim | Helderloh",
+   "startTimestamp": "30.03.2026",
+   "coordinate": {
+    "lat": 51.782097,
+    "long": 6.50722
+   },
+   "description": [
+    "A3 | Arnheim | Helderloh",
+    "",
+    "8 Ladepunkte ",
+    "DC Kupplung Combo (CCS)",
+    "200+kW",
+    "",
+    "Ladesäulenbetreiber: Autostrom plus GmbH",
+    "",
+    "Ausstattungsmerkmale:",
+    "- Überdachung",
+    "- Beleuchtung",
+    "- Ad-Hoc-Laden",
+    "- Barrierefrei",
+    "",
+    "Dieser Standort ist Teil des Deutschlandnetzes."
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  }
+ ]
+}

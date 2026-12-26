@@ -1,0 +1,126 @@
+{
+ "closure": [
+  {
+   "identifier": "2023-000845--vi-fbm.2027-01-04_21-00-00-000.devi-zus.2024-06-03_20-00-00-000.f_182.de252",
+   "icon": "448",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "50.919128533671376,7.078014935355472,50.922764592923535,7.061460579956353",
+   "point": "50.919128533671376,7.078014935355472",
+   "startLcPosition": "1000",
+   "impact": {
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "CLOSED",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "CLOSURE_ENTRY_EXIT",
+   "subtitle": " AD Köln-Heumar (aus Richtung Königsforst) auf die A4 (in Richtung AK Köln-Gremberg)",
+   "title": "BW AK Gremberg",
+   "coordinate": {
+    "lat": 50.919128533671376,
+    "long": 7.078014935355472
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "04.01.27 21:00 bis zum 05.01.27 05:00 Uhr.",
+    "05.01.27 21:00 bis zum 06.01.27 05:00 Uhr.",
+    "06.01.27 21:00 bis zum 07.01.27 05:00 Uhr.",
+    "07.01.27 21:00 bis zum 08.01.27 05:00 Uhr.",
+    "(Ende der Gesamtmaßnahme: 22.09.29)",
+    "",
+    "Abfahrt von der A3: AD Köln-Heumar (aus Richtung Königsforst) auf die A4 (in Richtung AK Köln-Gremberg)",
+    "",
+    "Länge: konnte nicht ermittelt werden",
+    "",
+    "BW AK Gremberg"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      7.078014935,
+      50.919128534
+     ],
+     [
+      7.0778211,
+      50.919143201
+     ],
+     [
+      7.0771887,
+      50.919185901
+     ],
+     [
+      7.078014935,
+      50.919128534
+     ]
+    ]
+   }
+  },
+  {
+   "identifier": "2026-065180--vi-fbm.2027-01-06_07-30-00-000.devi-zus.2027-01-06_07-30-00-000.de5",
+   "icon": "448",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.8631903130845,6.243953642876922,51.86346881231078,6.241514209790003",
+   "point": "51.8631903130845,6.243953642876922",
+   "startLcPosition": "1000",
+   "impact": {
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "BORDER_RIGHT",
+     "BREAKDOWN_LANE"
+    ]
+   },
+   "display_type": "CLOSURE_ENTRY_EXIT",
+   "subtitle": " Oberhausen -> Arnheim",
+   "title": "A3 Arbeiten an Schutzeinrichtungen",
+   "coordinate": {
+    "lat": 51.8631903130845,
+    "long": 6.243953642876922
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "06.01.27 von 07:30 bis 16:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 06.01.27)",
+    "",
+    "Von A3: Oberhausen -> Arnheim, zwischen 3.9 km hinter AS Emmerich-Ost und AS Elten nach Abfahrt von der A3: AS Emmerich (aus Richtung Emmerich-Ost)",
+    "",
+    "Länge: konnte nicht ermittelt werden",
+    "",
+    "A3 Arbeiten an Schutzeinrichtungen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6.243953643,
+      51.863190313
+     ],
+     [
+      6.2436318,
+      51.863201801
+     ],
+     [
+      6.2431814,
+      51.863220901
+     ],
+     [
+      6.243953643,
+      51.863190313
+     ]
+    ]
+   }
+  }
+ ]
+}

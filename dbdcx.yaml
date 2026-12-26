@@ -1,0 +1,106 @@
+name: autobahn
+title: "Autobahn: Roadworks and Traffic in Germany"
+description: >
+  The roadworks, closures, traffic warnings, charging stations and lorry parks on the German motorways, from Die
+  Autobahn GmbH des Bundes.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: autobahn_roadworks
+    kind: table
+    description: "Roadworks, now and planned."
+    parameters:
+      - name: road
+        type: varchar
+        optional: true
+
+  - name: autobahn_warnings
+    kind: table
+    description: "Traffic warnings, such as jams."
+    parameters:
+      - name: road
+        type: varchar
+        optional: true
+
+  - name: autobahn_closures
+    kind: table
+    description: "Closures of roads, entries and exits."
+    parameters:
+      - name: road
+        type: varchar
+        optional: true
+
+  - name: autobahn_charging_stations
+    kind: table
+    description: "Charging stations at the motorways."
+    parameters:
+      - name: road
+        type: varchar
+        optional: true
+
+  - name: autobahn_lorry_parks
+    kind: table
+    description: "Parking for lorries at the motorways."
+    parameters:
+      - name: road
+        type: varchar
+        optional: true
+
+  - name: autobahn_roads
+    kind: table
+    description: "The motorways."
+    parameters: []
+
+examples:
+  - title: "Roadworks, now and planned"
+    description: The first 10 rows.
+    function: autobahn_roadworks
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_roadworks('A1')
+        LIMIT 10
+  - title: "Traffic warnings, such as jams"
+    description: The first 10 rows.
+    function: autobahn_warnings
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_warnings('A1')
+        LIMIT 10
+  - title: "Closures of roads, entries and exits"
+    description: The first 10 rows.
+    function: autobahn_closures
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_closures('A1')
+        LIMIT 10
+  - title: "Charging stations at the motorways"
+    description: The first 10 rows.
+    function: autobahn_charging_stations
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_charging_stations('A1')
+        LIMIT 10
+  - title: "Parking for lorries at the motorways"
+    description: The first 10 rows.
+    function: autobahn_lorry_parks
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_lorry_parks('A1')
+        LIMIT 10
+  - title: "The motorways"
+    description: The first 10 rows.
+    function: autobahn_roads
+    statements:
+      - |
+        SELECT *
+        FROM autobahn_roads()
+        LIMIT 10

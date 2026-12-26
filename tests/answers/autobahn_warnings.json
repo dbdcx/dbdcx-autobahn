@@ -1,0 +1,106 @@
+{
+ "warning": [
+  {
+   "identifier": "NLW_2026_004444--vi-hind.2026-12-26_08-28-00-994.de0",
+   "icon": "101",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "50.04136086689227,8.416494088676426,50.029379069685255,8.463067669131199",
+   "point": "50.04136086689227,8.416494088676426",
+   "startLcPosition": "163",
+   "display_type": "WARNING",
+   "subtitle": " Köln -> Frankfurt",
+   "title": "A3 | Johannespfad - Raunheim",
+   "startTimestamp": "2026-12-24T18:39:00+01:00",
+   "coordinate": {
+    "lat": 50.04136086689227,
+    "long": 8.416494088676426
+   },
+   "description": [
+    "Beginn: 24.12.26 um 18:39 Uhr",
+    "",
+    "",
+    "A3: Köln -> Frankfurt, zwischen 0.4 km hinter Johannespfad und 1.0 km vor AS Raunheim",
+    " ",
+    "Ereignisnummer: NLW_2026_004444"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "source": "eva",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.416494089,
+      50.041360867
+     ],
+     [
+      8.418151537,
+      50.040869278
+     ],
+     [
+      8.419410298,
+      50.04050753
+     ],
+     [
+      8.416494089,
+      50.041360867
+     ]
+    ]
+   }
+  },
+  {
+   "identifier": "NLW_2026_002954--vi-hind.2026-12-26_08-31-01-045.de0",
+   "icon": "101",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "50.376313445929085,8.095970966993105,50.2965352830264,8.237946822937603",
+   "point": "50.376313445929085,8.095970966993105",
+   "startLcPosition": "172",
+   "display_type": "WARNING",
+   "subtitle": " Köln -> Frankfurt",
+   "title": "A3 | Limburg-Süd - Idstein",
+   "startTimestamp": "2026-09-09T14:43:00+02:00",
+   "coordinate": {
+    "lat": 50.376313445929085,
+    "long": 8.095970966993105
+   },
+   "description": [
+    "Beginn: 09.09.26 um 14:43 Uhr",
+    "",
+    "Ereignismeldung:",
+    "- Fahrbahnschäden",
+    "",
+    "A3: Köln -> Frankfurt, zwischen 1.0 km hinter AS Limburg-Süd und 9.6 km vor AS Idstein",
+    " ",
+    "Ereignisnummer: NLW_2026_002954"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "source": "eva",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.095970967,
+      50.376313446
+     ],
+     [
+      8.09926596,
+      50.375012783
+     ],
+     [
+      8.104902394,
+      50.372796106
+     ],
+     [
+      8.095970967,
+      50.376313446
+     ]
+    ]
+   }
+  }
+ ]
+}
